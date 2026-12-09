@@ -10,6 +10,9 @@ LINE = (
     "drags it to the bathtub, and sits guarding it until breakfast, as if rent were due."
 )
 
+# The gate requires one line of 1-199 characters: refuse to write anything else.
+assert "\n" not in LINE and 1 <= len(LINE) <= 199, "entry line must be a single line of 1-199 characters"
+
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
